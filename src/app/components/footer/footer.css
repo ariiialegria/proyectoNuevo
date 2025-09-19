@@ -1,0 +1,8 @@
+p{
+    width: 100%;
+    background-color: rgb(124, 124, 199);
+    color: rgb(255, 255, 255);
+    height: 60px;
+    display: flex;
+    justify-content: center;
+}

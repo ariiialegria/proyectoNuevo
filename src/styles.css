@@ -1,1 +1,18 @@
 /* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Quicksand:wght@300..700&display=swap');
+
+
+/*cambia toooda la tipografia de todo el proyecto*/
+*{
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+
+}
+/*aplicamos por etiqueta*/
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #fff3fb;
+    color: #333;
+}
